@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.johnwcik/cn-ecommerce-extractor",
+  "title": "Chinese E-commerce Product Extractor",
+  "description": "Extract structured product data (title, price in CNY, images, description, JSON-LD) from Chinese e-commerce product page HTML. Zero dependencies, fully offline.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Johnwcik/cn-ecommerce-extractor",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Johnwcik/cn-ecommerce-extractor/releases/download/v1.0.0/cn-ecommerce-extractor-1.0.0.mcpb",
+      "version": "1.0.0",
+      "fileSha256": "3070cdee9bb89d9f5aec9fdc916dd88bee2aa9fbb8ff7faa644e16b4fc5426af",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
