@@ -41,3 +41,9 @@ python -m unittest test_server -v
 ## License
 
 MIT
+
+## Glama MCP Server Listing
+
+[![cn-ecommerce-extractor MCP server](https://glama.ai/mcp/servers/Johnwcik/cn-ecommerce-extractor/badges/score.svg)](https://glama.ai/mcp/servers/Johnwcik/cn-ecommerce-extractor)
+
+Browse tools, check the quality score, and test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
