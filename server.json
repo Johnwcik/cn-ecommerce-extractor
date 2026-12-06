@@ -1,8 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.johnwcik/cn-ecommerce-extractor",
-  "title": "Chinese E-commerce Product Extractor",
-  "description": "Extract product title, CNY price, images and JSON-LD from Chinese e-commerce page HTML. Offline.",
+  "name": "io.github.Johnwcik/cn-ecommerce-extractor",
+  "description": "Extract title, price (CNY), images and JSON-LD from Chinese e-commerce page HTML. Offline.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/Johnwcik/cn-ecommerce-extractor",
