@@ -47,3 +47,14 @@ MIT
 [![cn-ecommerce-extractor MCP server](https://glama.ai/mcp/servers/Johnwcik/cn-ecommerce-extractor/badges/score.svg)](https://glama.ai/mcp/servers/Johnwcik/cn-ecommerce-extractor)
 
 Browse tools, check the quality score, and test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
+## Hosted version (no install needed)
+
+The same extraction logic also runs as a hosted Apify Actor, if you would
+rather not install anything locally:
+
+- Actor page: https://apify.com/money-maker-2026/cn-ecommerce-extractor
+- Standby mode, JSON output, pay per extraction event.
+
+This repository is the open-source MCP server; the hosted Actor is the paid
+convenience version of the same code.
